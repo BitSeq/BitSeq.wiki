@@ -105,7 +105,7 @@ $ $BitSeq/estimateDE -o data -p data.param data1-[12].rpkm C data2-[12].rpkm
  * adding options `--samples` tells program to output also the samples of condition mean expression in files *data-C0.est* and *data-C1.est*
 
 Program creates file *data.pplr* which contains Probability of Positive Log Ratio, mean log2 fold change, confidence intervals, and mean condition mean expressions.
-The [PPLR] values can be used to rank the transcripts based on the DE belief.
+The [PPLR](https://github.com/BitSeq/BitSeq/wiki/PPLR) values can be used to rank the transcripts based on the DE belief.
 
 ## Other programs:
 
