@@ -1,8 +1,10 @@
-# Introduction
+# Overview of BitSeq usage
 
-This page gives overview of BitSeq usage.
+BitSeq analysis consists of two stages:
+* Stage 1 for expression estimation; and
+* Stage 2 for differential expression estimation.
 
-# Details
+These are explained in detail below.
 
 ## Stage 1:
 
