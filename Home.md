@@ -1,1 +1,1 @@
-Welcome to the BitSeq wiki!
+We now have most of this material in the [BitSeq webpage](http://bitseq.github.io/)
